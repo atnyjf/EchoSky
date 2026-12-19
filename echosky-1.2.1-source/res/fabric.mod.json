@@ -1,0 +1,6 @@
+{ "schemaVersion": 1, "id": "echosky", "version": "@V@", "name": "EchoSky",
+  "description": "Synced 3D lyrics in your world, and skies that match your music.",
+  "icon": "echosky/icon.png", "environment": "client", "license": "MIT",
+  "entrypoints": { "client": ["echosky.EchoSky"] },
+  "mixins": ["echosky.mixins.json"],
+  "depends": { "fabricloader": "@LOADER@", "minecraft": "@MC@", "java": ">=25" } }

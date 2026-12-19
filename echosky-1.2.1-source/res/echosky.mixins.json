@@ -1,0 +1,3 @@
+{ "required": true, "package": "echosky.mixin", "compatibilityLevel": "JAVA_25",
+  "client": ["OptionsMixin", "MinecraftMixin", "HudMixin", "LevelRendererMixin", "SkyRendererMixin", "FogRendererMixin", "CustomSubmitMixin", "SubmitCollectionMixin"],
+  "injectors": { "defaultRequire": 1 } }
